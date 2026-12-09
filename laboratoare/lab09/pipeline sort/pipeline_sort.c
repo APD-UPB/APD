@@ -56,6 +56,7 @@ int main(int argc, char * argv[]) {
 		for(i = 0; i < nProcesses - 1; i++)
 			v[i] = random() % 200;
 		N = nProcesses - 1;
+		printf("Vectorul initial:\n");
 		displayVector(v);
 
 		// make copy to check it against qsort
@@ -64,13 +65,17 @@ int main(int argc, char * argv[]) {
 			vQSort[i] = v[i];
 		qsort(vQSort, nProcesses - 1, sizeof(int), cmp);
 
-		// TODO send the vector to rank == 1
+		// TODO send the vector (1 element at a time) to rank == 1
 
+		// TODO receive the sorted vector (1 element at a time) from rank == 1
 
+		printf("Vectorul sortat:\n");
 		displayVector(v);
 		compareVectors(v, vQSort);
-	} else {
+	} else { // rank == 1...nPorcesses - 1
 		// TODO sort the vector v using N processes (N == nProcesses - 1)
+
+		// TODO transport the values to the left (towards rank 0)
 		
 	}
 
