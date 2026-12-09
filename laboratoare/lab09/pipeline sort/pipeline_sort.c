@@ -43,12 +43,9 @@ int main(int argc, char * argv[]) {
 	printf("Hello from %i/%i\n", rank, nProcesses);
 
 	if(rank==0) { // This code is run by a single process
-		int intialValue = -1;
-		int sorted = 0;
-		int aux;
 		int *v = (int*)malloc(sizeof(int) * (nProcesses - 1));
 		int *vQSort = (int*)malloc(sizeof(int) * (nProcesses - 1));
-		int i, val;
+		int i;
 
 		// generate the vector v with random values
 		// DO NOT MODIFY
