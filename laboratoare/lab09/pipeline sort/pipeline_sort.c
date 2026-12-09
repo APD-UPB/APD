@@ -72,10 +72,10 @@ int main(int argc, char * argv[]) {
 		printf("Vectorul sortat:\n");
 		displayVector(v);
 		compareVectors(v, vQSort);
-	} else { // rank == 1...nPorcesses - 1
+	} else { // rank == [1 ... nPorcesses - 1]
 		// TODO sort the vector v using N processes (N == nProcesses - 1)
 
-		// TODO transport the values to the left (towards rank 0)
+		// TODO transport (1 element at a time) the values to the left (towards rank 0)
 		
 	}
 
